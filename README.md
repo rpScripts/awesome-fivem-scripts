@@ -68,6 +68,7 @@ Most modern scripts depend on these.
 
 - [FiveM docs](https://docs.fivem.net/docs/) - official scripting manual and natives.
 - [fivemdocs.com](https://fivemdocs.com/) - guides for server owners and script developers.
+- [DisDev GTA Docs](https://skyrise-off.github.io/disdev-gta-docs/) ([source, CC0](https://github.com/Skyrise-Off/disdev-gta-docs)) - GTA V game data (vehicles, weapons, peds, zones, IPLs, missions) and FiveM essentials (ESX, QBCore, Qbox, ox libraries, fxmanifest, state bags), as pages and JSON files, in 14 languages.
 - [RPScripts docs](https://rpscripts.net/docs/) - install guides and framework notes.
 
 ## Before you install anything
